@@ -16,4 +16,20 @@ p {
   font-family: Arial
 }
 
+.header {
+    background-color: green;
+    text-align: center;
+    padding: 20px;
+}
+
+.header img {
+    width: 150px;
+    height: auto;
+}
+
+.header h1 {
+    color: white;
+    font-size: 40px;
+    font-family: Arial;
+}
 
