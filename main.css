@@ -15,8 +15,8 @@ p {
 }
 
 .header {
-    background-color: blue;     /* Changed from green to blue */
-    text-align: right;          /* Changed from center to right */
+    background-color: #003366;  /* Darker blue for better contrast */
+    text-align: right;
     padding: 20px;
 }
 
