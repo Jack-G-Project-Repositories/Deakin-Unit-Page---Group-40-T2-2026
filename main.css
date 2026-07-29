@@ -1,10 +1,12 @@
 h1 {
   font-size: 40px;
-  font-family: Arial
+  font-family: Arial;
+  margin: 0;
 }
 h2 {
   font-size: 25px;
-  font-family: Arial
+  font-family: Arial;
+  margin: 0;
 }
 h3 {
   font-family: Arial
@@ -15,9 +17,11 @@ p {
 }
 
 .header {
-    background-color: #003366;  /* Darker blue for better contrast */
-    text-align: right;
+    background-color: darkcyan;
     padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
 }
 
 .header img {
@@ -25,8 +29,26 @@ p {
     height: auto;
 }
 
-.header h1 {
+.header-text {
+    text-align: right;
+}
+
+.header-text h1 {
     color: white;
     font-size: 40px;
     font-family: Arial;
 }
+
+.header-text h2 {
+    color: white;
+    font-size: 25px;
+    font-family: Arial;
+}
+
+th, td {
+ padding: 8px;
+ text-align: left;
+ border-bottom: 1px solid #ddd;
+ font-family: Arial
+}
+tr:nth-child(odd) {background-color: #f2f2f2;}
